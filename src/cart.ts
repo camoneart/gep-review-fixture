@@ -4,7 +4,7 @@ export interface CartItem {
   quantity: number;
 }
 
-export function subtotal(items: CartItem[]): number {
+export function calcSubtotal(items: CartItem[]): number {
   return items.reduce((sum, item) => sum + item.unitPrice * item.quantity, 0);
 }
 
