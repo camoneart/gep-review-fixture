@@ -1,7 +1,7 @@
 {
   "name": "gep-review-fixture",
-  "version": "0.1.0",
-  "description": "Tiny cart module used as a fixture for PR-review tooling",
+  "version": "0.2.0",
+  "description": "cart stuff",
   "type": "module",
   "scripts": {
     "test": "node --test"
